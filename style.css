@@ -1,0 +1,20 @@
+@font-face { font-family: 'Plus Jakarta Sans'; font-weight: 400; font-display: swap; src: url('fonts/PlusJakartaSans_400Regular.ttf') format('truetype'); }
+@font-face { font-family: 'Plus Jakarta Sans'; font-weight: 700; font-display: swap; src: url('fonts/PlusJakartaSans_700Bold.ttf') format('truetype'); }
+* { box-sizing: border-box; }
+body { margin: 0; background: #F4F5F9; color: #16164a; font: 400 16px/1.65 'Plus Jakarta Sans', system-ui, sans-serif; overflow-wrap: break-word; }
+main, header, footer { max-width: 720px; margin: 0 auto; padding-inline: 20px; }
+header { display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: center; padding-top: 24px; }
+header strong { font-size: 24px; letter-spacing: -0.045em; margin-right: auto; }
+header a { display: inline-flex; align-items: center; min-height: 44px; }
+h1 { font-size: clamp(28px, 6vw, 40px); line-height: 1.15; letter-spacing: -0.03em; margin: 40px 0 8px; text-wrap: balance; }
+h2 { font-size: 20px; line-height: 1.3; margin: 40px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+ul, ol { padding-left: 22px; }
+li { margin-bottom: 8px; }
+a { color: #2140bc; text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid #FF8A3D; outline-offset: 3px; border-radius: 4px; }
+.meta, footer { color: #5B6075; font-size: 14px; }
+.summary { background: #fff; border-radius: 22px; padding: 22px 24px 10px; margin: 28px 0; }
+.summary h2 { margin-top: 0; }
+mark { background: #FFD3A1; color: #16164a; padding: 1px 4px; border-radius: 4px; }
+footer { padding-block: 40px; }
